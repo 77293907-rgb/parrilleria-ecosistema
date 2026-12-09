@@ -1,0 +1,1 @@
+Sigue estrictamente todas las instrucciones definidas en `AGENTS.md`.

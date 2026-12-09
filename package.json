@@ -1,0 +1,8 @@
+{
+  "name": "parrilleria-ecosistema",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

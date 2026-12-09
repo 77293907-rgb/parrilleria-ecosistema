@@ -1,0 +1,7 @@
+{
+  "name": "@parrilleria/shared",
+  "private": true,
+  "scripts": {
+    "echo": "echo ok"
+  }
+}

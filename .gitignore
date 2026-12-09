@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+out/
+.next/
+.expo/
+*.sqlite
+*.db
+*.log
+.DS_Store
+
+# Electron / Tauri
+release/
+src-tauri/target/

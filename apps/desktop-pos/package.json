@@ -1,0 +1,7 @@
+{
+  "name": "@parrilleria/desktop-pos",
+  "private": true,
+  "scripts": {
+    "echo": "echo ok"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@parrilleria/web",
+  "private": true,
+  "scripts": {
+    "echo": "echo ok"
+  }
+}

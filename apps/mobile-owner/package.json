@@ -1,0 +1,7 @@
+{
+  "name": "@parrilleria/mobile-owner",
+  "private": true,
+  "scripts": {
+    "echo": "echo ok"
+  }
+}

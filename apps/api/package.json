@@ -1,0 +1,10 @@
+{
+  "name": "@parrilleria/api",
+  "private": true,
+  "scripts": {
+    "echo": "echo ok"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
