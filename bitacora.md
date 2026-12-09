@@ -71,3 +71,13 @@
 - **Siguiente paso:** el usuario debe subir el workflow, abrir un PR de prueba y confirmar que el job "Lint y test" corre en verde en la pestaña Actions. Si es así, marcar M-03 como `[HECHO]`. La siguiente meta (M-04) es `[MANUAL - NEON]`: los agentes de código deben detenerse ahí.
 
 ---
+
+## Entrada
+
+- **Fecha / Agente:** 2026-12-09 | Usuario (verificación)
+- **Meta(s):** M-03 (Tramo 1A)
+- **Cambios:** ninguno adicional — solo verificación del trabajo ya escrito por Claude Desktop en la entrada anterior. Marcada M-03 como `[HECHO]` en `metas.md`.
+- **Verificación:** usuario creó el repo en GitHub, subió `main` y `test/ci-m03`, y abrió un PR de prueba; el workflow CI (job "Lint y test") apareció y corrió en GitHub Actions.
+- **Siguiente paso:** M-03 queda `[HECHO]`. Cierra el Tramo 1A de código. M-04 es `[MANUAL - NEON]` (proyectos Supabase `staging` y `production`): los agentes de código deben detenerse ahí; la ejecuta el usuario con Gemini Neon. Commit sugerido para este cierre: `docs: M-03 verificada y marcada HECHO`.
+
+---
