@@ -27,7 +27,7 @@
     - Excluir artefactos propios de Electron/Tauri y de Expo (`.expo/`, `out/`).
   - **Criterio de aceptación:** `git status` no muestra `node_modules` ni ningún `.env` tras instalar dependencias de prueba.
 
-- `[EN_VERIFICACION]` **M-03 (Tramo 1A):** CI básico (lint + test en cada PR).
+- `[HECHO]` **M-03 (Tramo 1A):** CI básico (lint + test en cada PR).
   - **Ejecutor asignado:** OpenCode/Codex Free
   - **Referencia doc:** `docs/ARQUITECTURA.md` §4 Estructura 0, punto 2
   - **Contexto local:** `package.json` raíz (de M-01)
