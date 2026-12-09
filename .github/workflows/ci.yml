@@ -1,0 +1,40 @@
+name: CI
+
+# CI básico (M-03): lint + test en cada Pull Request.
+# Sin paso de despliegue (depende de que exista apps/api desplegable).
+
+on:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    name: Lint y test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      # --if-present: los workspaces que no definan el script se saltan sin fallar.
+      - name: Lint (workspaces con script "lint")
+        run: npm run lint --workspaces --if-present
+
+      - name: Test (workspaces con script "test")
+        run: npm test --workspaces --if-present
